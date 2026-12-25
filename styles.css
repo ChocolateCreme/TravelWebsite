@@ -49,3 +49,26 @@ p {
 
     margin: 20px auto;
 }
+
+.location {
+    background-color: darkgreen;
+    font-size: 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 150px;
+    margin: 20px;
+    box-shadow: -5px -5px 5px skyblue;
+}
+
+.location:hover{
+    background-color: brown;
+}
+
+.location:active{
+    background: skyblue;
+}
