@@ -49,3 +49,18 @@ p {
 
     margin: 20px auto;
 }
+
+#cape_cod_images{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+#cape_cod_images img{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    height: 300px;
+    width: auto;
+    box-shadow: 0px 0px 10px 10px grey;
+}
